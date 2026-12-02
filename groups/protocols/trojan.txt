@@ -1,2 +1,1 @@
-trojan://tKWYgKbf02jpeWghapEWeJyaCSG0CeNN@185.134.201.231:2226?alpn=http/1.1&fp=edge&security=tls&sni=vkc9.secured-by-tenzo.sbs#0197%20%7C%20%F0%9F%87%B8%F0%9F%87%AA%20Sweden%20%7C%20%5B589ms%5D
-trojan://M9fuA8KNPVmS4T0WS9Uz8AryZw-DnmZ6@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#0203%20%7C%20%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B619ms%5D
+trojan://yKM02TDSYTA_fZCAAjsU58J8Yw_9E8sg@151.115.101.137:443?alpn=h2,http/1.1&fp=firefox&security=tls&sni=static.24ip.me#0069%20%7C%20%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B645ms%5D

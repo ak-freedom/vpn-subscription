@@ -1,14 +1,1 @@
-hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8444?sni=edge-ru3.dataload-cdn.ru#0058%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B279ms%5D
-hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8444?sni=edge-ru3.dataload-cdn.ru&alpn=h3#0063%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B298ms%5D
-hysteria2://4016fe99-668f-40ca-bdf6-5d12e75ebb6b@64.188.65.227:443?sni=gr.zainet.tech#0074%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B319ms%5D
-hysteria2://89a4df1a-9b59-42e9-8dea-f859b0161d29@13.143.133.204:443?sni=node.unlocknet.store&alpn=h3#0094%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B352ms%5D
-hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8450?sni=edge-ru3.dataload-cdn.ru&alpn=h3#0134%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B425ms%5D
-hysteria2://fb721937-6284-4892-9cbd-c3ba2cb66b4a@5.35.89.180:443?sni=5-35-89-180.sslip.io#0140%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B440ms%5D
-hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@5.59.206.76:8446?sni=edge-ru8.dataload-cdn.ru&alpn=h3#0174%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B521ms%5D
-hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8454?sni=edge-ru3.dataload-cdn.ru&alpn=h3#0185%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B557ms%5D
-hysteria2://58cdc3b0-6ea8-4995-9329-6b93919b6d7d@136.234.38.2:8451?sni=edge-ru3.dataload-cdn.ru&alpn=h3#0195%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B584ms%5D
-hysteria2://cf0e8b75-5506-49ab-99a4-3760e32ee31e@85.118.161.80:4443?sni=dupecloud.cakecat.cc#0200%20%7C%20%F0%9F%87%A9%F0%9F%87%AA%20Germany%20%7C%20%5B606ms%5D
-hysteria2://H7mP2xY9kJ4nQ8wR5tF6vB3z@3.16.50.88:443?allow_insecure=1&insecure=1&path=%2F&sni=vpn-us-004.fastervpn.world#0221%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B721ms%5D
-hysteria2://55f3f429-0b7d-489e-b2c4-3a735ac5a405@37.18.15.116:5555?sni=wl11.white-dns.cloud&alpn=h3#0229%20%7C%20%F0%9F%87%B7%F0%9F%87%BA%20Russian%20Federation%20%7C%20%5B742ms%5D
-hy2://alvin9999.com@42.200.231.107:34567?sni=quick.634570.xyz&insecure=0#0301%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1262ms%5D
-hysteria2://94262efe-135e-4b79-ba5a-bd8ba221e47c@217.116.172.94:39003?insecure=1&sni=www.bing.com#0384%20%7C%20%F0%9F%87%B8%F0%9F%87%AC%20Singapore%20%7C%20%5B1946ms%5D
+hysteria2://alvin9999.com@42.200.173.148:34567?sni=quick.634570.xyz#0167%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1416ms%5D
