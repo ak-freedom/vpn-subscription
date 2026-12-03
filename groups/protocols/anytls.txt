@@ -1,9 +1,8 @@
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?insecure=1&sni=docs.microsoft.com&fp=chrome#0143%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1030ms%5D
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#0161%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1388ms%5D
-anytls://0324fbc29561@a54ge.df6h451rh.xin:443?insecure=1&sni=docs.microsoft.com&fp=chrome#0162%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1390ms%5D
-anytls://0324fbc29561@a54ge.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0165%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1409ms%5D
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0168%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1419ms%5D
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?insecure=1&sni=docs.microsoft.com#0175%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1460ms%5D
-anytls://0324fbc29561@a54ge.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#0184%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1506ms%5D
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0211%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1806ms%5D
-anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?sni=sdf65h46wr.df6h451rh.xin&insecure=1#0218%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B2026ms%5D
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?sni=images.ctfassets.net&insecure=1#0083%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1025ms%5D
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&sni=images.ctfassets.net#0087%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1091ms%5D
+anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#0089%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1160ms%5D
+anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?insecure=1#0090%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1165ms%5D
+anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?insecure=1&sni=docs.microsoft.com&fp=chrome#0091%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1175ms%5D
+anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0101%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1415ms%5D
+anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?insecure=1&sni=docs.microsoft.com#0108%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1466ms%5D
+anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?sni=images.ctfassets.net&insecure=1#0138%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B2667ms%5D
