@@ -1,1 +1,0 @@
-trojan://aDCk5ndEP4BSB60oUsAJHzS-xuGY6BFR@151.115.101.137:443?security=tls&sni=static.24ip.me&alpn=h2%2Chttp%2F1.1&fp=firefox#0042%20%7C%20%F0%9F%87%B5%F0%9F%87%B1%20Poland%20%7C%20%5B634ms%5D

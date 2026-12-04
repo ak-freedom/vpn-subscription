@@ -1,8 +1,5 @@
-anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?sni=images.ctfassets.net&insecure=1#0083%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1025ms%5D
-anytls://0324fbc29561@5641sdds.df6h451rh.xin:443?insecure=1&sni=images.ctfassets.net#0087%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1091ms%5D
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443/?insecure=1&sni=docs.microsoft.com&fp=chrome#0089%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1160ms%5D
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?insecure=1#0090%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1165ms%5D
-anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?insecure=1&sni=docs.microsoft.com&fp=chrome#0091%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1175ms%5D
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0101%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1415ms%5D
-anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?insecure=1&sni=docs.microsoft.com#0108%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1466ms%5D
-anytls://0324fbc29561@sdf65h46wr.df6h451rh.xin:443?sni=images.ctfassets.net&insecure=1#0138%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B2667ms%5D
+anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0099%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B1116ms%5D
+anytls://0324fbc29561@a54ge.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0114%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1361ms%5D
+anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?security=tls&type=tcp&allowInsecure=1&sni=docs.microsoft.com&insecure=1&udp=1#0121%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1426ms%5D
+anytls://2902c46c8493@rtifgjdr.df6h451rh.xin:443?sni=docs.microsoft.com&insecure=1#0122%20%7C%20%F0%9F%87%B9%F0%9F%87%BC%20Taiwan%20%7C%20%5B1445ms%5D
+anytls://2902c46c8493@ibsdsf.df6h451rh.xin:443?security=tls&type=tcp&allowInsecure=1&sni=docs.microsoft.com&fp=chrome&insecure=1&udp=1#0157%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B2437ms%5D
