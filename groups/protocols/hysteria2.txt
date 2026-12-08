@@ -1,1 +1,0 @@
-hysteria2://409d337a-0b96-44a4-a034-ff0febbbd2a5@45.139.196.56:443?sni=edge1.oneokser.com&fp=firefox&alpn=h3#0011%20%7C%20%F0%9F%87%AC%F0%9F%87%A7%20United%20Kingdom%20%7C%20%5B365ms%5D
