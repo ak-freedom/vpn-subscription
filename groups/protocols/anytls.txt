@@ -1,0 +1,1 @@
+anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?security=tls&type=tcp&headerType=none#0023%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B1183ms%5D
