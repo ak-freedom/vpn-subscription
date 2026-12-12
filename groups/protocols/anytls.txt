@@ -1,1 +1,1 @@
-anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?security=tls&type=tcp&headerType=none#0023%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B1183ms%5D
+anytls://0324fbc29561@5641sdds.df6h451rh.xin:443/?insecure=1&sni=images.ctfassets.net&fp=chrome#0044%20%7C%20%F0%9F%87%AD%F0%9F%87%B0%20Hong%20Kong%20%7C%20%5B2302ms%5D
