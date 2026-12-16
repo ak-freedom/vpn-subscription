@@ -1,37 +1,37 @@
 {
-  "checked_at": "2026-12-13T21:17:19.798577+00:00",
-  "candidates": 28491,
-  "working": 84,
+  "checked_at": "2026-12-15T21:27:36.013123+00:00",
+  "candidates": 39312,
+  "working": 45,
   "rounds": 3,
   "source_errors": 6,
   "working_protocols": {
-    "vless": 45,
-    "trojan": 1,
-    "socks": 38
+    "vless": 33,
+    "socks": 11,
+    "shadowsocks": 1
   },
   "groups": {
-    "protocols/vless.txt": 45,
+    "protocols/vless.txt": 33,
     "protocols/vmess.txt": 0,
-    "protocols/trojan.txt": 1,
-    "protocols/shadowsocks.txt": 0,
-    "protocols/socks.txt": 38,
+    "protocols/trojan.txt": 0,
+    "protocols/shadowsocks.txt": 1,
+    "protocols/socks.txt": 11,
     "protocols/hysteria.txt": 0,
     "protocols/hysteria2.txt": 0,
     "protocols/tuic.txt": 0,
     "protocols/wireguard.txt": 0,
     "protocols/anytls.txt": 0,
     "protocols/ssr.txt": 0,
-    "regions/russia.txt": 18,
-    "regions/global.txt": 66,
+    "regions/russia.txt": 9,
+    "regions/global.txt": 36,
     "regions/unknown.txt": 0,
     "speed/fast.txt": 0,
     "speed/medium.txt": 0,
     "speed/slow.txt": 0,
-    "speed/unknown.txt": 84,
+    "speed/unknown.txt": 45,
     "latency/low.txt": 0,
     "latency/medium.txt": 1,
-    "latency/high.txt": 83,
-    "fastest.txt": 84
+    "latency/high.txt": 44,
+    "fastest.txt": 45
   },
-  "metadata_at": "2026-12-13T21:17:21.660052+00:00"
+  "metadata_at": "2026-12-15T21:27:45.053231+00:00"
 }
