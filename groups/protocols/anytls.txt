@@ -1,3 +1,0 @@
-anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?sni=72.249.200.68&insecure=0#0054%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B926ms%5D
-anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443?security=tls&type=tcp&packetEncoding=none&sni=72.249.200.68&sub_tag=B006-260618&udp=1&username=afacef5b14b6e315f63a996d&disable_sni=true#0055%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B949ms%5D
-anytls://afacef5b14b6e315f63a996d@72.249.200.68:8443/#0067%20%7C%20%F0%9F%87%BA%F0%9F%87%B8%20United%20States%20%7C%20%5B1447ms%5D

@@ -1,1 +1,9 @@
-hysteria://137.175.82.42:25671?alpn=h3&auth=dongtaiwang.com&downmbps=55&insecure=1&sub_tag=R002-260618&upmbps=11&x_toolall-mihomo=true&udp=true#0084%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B1953ms%5D
+ss://MjAyMi1ibGFrZTMtY2hhY2hhMjAtcG9seTEzMDU6cXdJa3k1VmpDVDlOMEtnMFhDMlNWL29FNExMbW9qMkpnQTY3OXhTYWh4ST0@8.211.120.204:443?Telegram=@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad,@GozargahAzad#0003%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B229ms%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.72:19999/?udp=1#0009%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B507ms%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@68.67.199.117:19999/?udp=1#0011%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B514ms%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@173.232.182.99:19999/?udp=1#0013%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B537ms%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.135:19999/?udp=1#0024%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B645ms%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@45.43.206.9:19999/?udp=1#0027%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B662ms%5D
+ss://YWVzLTI1Ni1nY206WlJwZ2FCZUd4dEVOSVhndmhwa1pCS3o5R25XUlMyZFljeDlPK2EyaXdOND0=@172.252.128.36:19999/?udp=1#0028%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B697ms%5D
+hysteria://137.175.82.44:25673?alpn=h3&auth=dongtaiwang.com&auth_str=dongtaiwang.com&downmbps=55&protocol=udp&insecure=1&udp=true&upmbps=11#0038%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B1583ms%5D
+hysteria://137.175.82.41:25674?alpn=h3&auth=dongtaiwang.com&downmbps=20&password=dongtaiwang.com&servername=bing.com&insecure=1&peer=bing.com&upmbps=20&x_toolall-mihomo=true&udp=true#0042%20%7C%20%F0%9F%8C%90%20Unknown%20%7C%20%5B1879ms%5D
