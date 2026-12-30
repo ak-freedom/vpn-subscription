@@ -1,0 +1,2 @@
+hy2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.239.240.66:47751?sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&insecure=1#0016%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20%5B362ms%5D
+hy2://kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU@172.233.38.94:47751?sni=api.push.apple.com&obfs=salamander&obfs-password=wyoOcudctAvHXATWFq6_2dNYgOD3htWY&insecure=1#0022%20%7C%20%F0%9F%87%B3%F0%9F%87%B1%20Netherlands%20%7C%20%5B465ms%5D
